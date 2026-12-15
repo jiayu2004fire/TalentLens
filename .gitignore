@@ -1,0 +1,40 @@
+# ==============================
+# 环境变量与敏感信息
+# ==============================
+.env
+.env.*
+!.env.example
+
+# ==============================
+# Python
+# ==============================
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+env/
+.conda/
+
+# ==============================
+# 运行时数据与产物
+# ==============================
+logs/
+*.log
+storage/
+data/raw/
+data/processed/
+data/failed/
+processed_feishu_messages.json
+tmp/
+temp/
+
+# ==============================
+# IDE 与系统文件
+# ==============================
+.idea/
+.DS_Store
+Thumbs.db
